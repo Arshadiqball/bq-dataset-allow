@@ -1,0 +1,9 @@
+{
+  "schema": [
+    "billing",
+    "analytics"
+  ],
+  "used": [
+    "billing"
+  ]
+}
